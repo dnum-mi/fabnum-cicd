@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.25.6](https://github.com/dnum-mi/fabnum-cicd/compare/v0.25.5...v0.25.6) (2026-12-03)
+
+
+### Dependencies
+
+* **deps:** update actions/setup-node to v7.2.0 ([a7aef23](https://github.com/dnum-mi/fabnum-cicd/commit/a7aef232ea4156b99cd80051e4ad46b3e2276310))
+* **deps:** update astral-sh/setup-uv to v10.4.1 ([3685f32](https://github.com/dnum-mi/fabnum-cicd/commit/3685f32daa6eaa6eb1ce15e7145a80ca31cbcf06))
+* **deps:** update astral-sh/setup-uv to v10.4.2 ([7efec24](https://github.com/dnum-mi/fabnum-cicd/commit/7efec24b806e136a0f64f18d24329a5d94aed18d))
+
 ## [0.25.5](https://github.com/dnum-mi/fabnum-cicd/compare/v0.25.4...v0.25.5) (2026-11-25)
 
 
