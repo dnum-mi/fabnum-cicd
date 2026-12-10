@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.25.7](https://github.com/dnum-mi/fabnum-cicd/compare/v0.25.6...v0.25.7) (2026-12-10)
+
+
+### Dependencies
+
+* **deps:** update github/codeql-action to v4.39.6 ([1431e10](https://github.com/dnum-mi/fabnum-cicd/commit/1431e10443249ca2e92e95ed1dd6fb68cf66aa52))
+* **deps:** update googleapis/release-please-action to v5.0.1 ([4cbb38c](https://github.com/dnum-mi/fabnum-cicd/commit/4cbb38c20c99f924a646c816b6e2f3866556661e))
+* **deps:** update googleapis/release-please-action to v5.0.2 ([0f530aa](https://github.com/dnum-mi/fabnum-cicd/commit/0f530aa40445e931ff510ba34e84d850c927df95))
+
 ## [0.25.6](https://github.com/dnum-mi/fabnum-cicd/compare/v0.25.5...v0.25.6) (2026-12-03)
 
 
