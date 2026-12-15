@@ -537,7 +537,7 @@ jobs:
     - name: Release new version
       id: release
       if: ${{ steps.sync-state.outputs.identical != 'true' }}
-      uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a  # v5.0.2
+      uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759  # v5.0.3
       with:
         # App token, then GH_PAT, then GITHUB_TOKEN. The first two can trigger
         # workflows, so the release pull request opened here actually runs its
