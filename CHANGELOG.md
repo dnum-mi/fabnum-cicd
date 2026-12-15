@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.25.7](https://github.com/dnum-mi/fabnum-cicd/compare/v0.25.6...v0.25.7) (2026-12-15)
+
+
+### Dependencies
+
+* **deps:** update github/codeql-action to v4.39.6 ([1431e10](https://github.com/dnum-mi/fabnum-cicd/commit/1431e10443249ca2e92e95ed1dd6fb68cf66aa52))
+* **deps:** update github/codeql-action to v4.39.7 ([b04599d](https://github.com/dnum-mi/fabnum-cicd/commit/b04599d925d7583b0cf903b27d609a93412686c6))
+* **deps:** update googleapis/release-please-action to v5.0.1 ([4cbb38c](https://github.com/dnum-mi/fabnum-cicd/commit/4cbb38c20c99f924a646c816b6e2f3866556661e))
+* **deps:** update googleapis/release-please-action to v5.0.2 ([0f530aa](https://github.com/dnum-mi/fabnum-cicd/commit/0f530aa40445e931ff510ba34e84d850c927df95))
+* **deps:** update googleapis/release-please-action to v5.0.3 ([ee69837](https://github.com/dnum-mi/fabnum-cicd/commit/ee698376d6ea2df823601a100ae0cc91274b4e8c))
+* **deps:** update marocchino/sticky-pull-request-comment to v4 ([9f8aa38](https://github.com/dnum-mi/fabnum-cicd/commit/9f8aa385d5ce8e7d01af3614c6a28f8edc1ae1a7))
+* **deps:** update peter-evans/create-pull-request to v8.1.4 ([95c7218](https://github.com/dnum-mi/fabnum-cicd/commit/95c7218bae463a020ac002f0b1e2fed39c3e0282))
+
 ## [0.25.6](https://github.com/dnum-mi/fabnum-cicd/compare/v0.25.5...v0.25.6) (2026-12-03)
 
 
